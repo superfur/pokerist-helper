@@ -1,0 +1,46 @@
+{
+  "name": "pokerist-helper",
+  "version": "1.0.0",
+  "description": "POKERIST 德州扑克辅助工具 - 实时状态读取与 GTO 分析",
+  "main": "dist/main.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:main\" \"npm run dev:renderer\" \"wait-on http://localhost:5173 && npm run electron:dev\"",
+    "dev:main": "tsc -w --project tsconfig.main.json",
+    "dev:renderer": "vite",
+    "build": "tsc --project tsconfig.main.json && vite build",
+    "start": "electron .",
+    "electron:dev": "electron .",
+    "typecheck": "tsc --noEmit",
+    "postinstall": "tsc --project tsconfig.main.json"
+  },
+  "keywords": [
+    "poker",
+    "gto",
+    "pokerist",
+    "electron",
+    "texas-holdem"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.18",
+    "@typescript-eslint/eslint-plugin": "^6.13.1",
+    "@typescript-eslint/parser": "^6.13.1",
+    "@vitejs/plugin-react": "^4.2.1",
+    "concurrently": "^8.2.2",
+    "wait-on": "^7.2.0",
+    "electron": "^28.0.0",
+    "eslint": "^8.54.0",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.8"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "tesseract.js": "^5.0.4",
+    "sharp": "^0.33.1"
+  }
+}
+

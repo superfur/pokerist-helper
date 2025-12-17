@@ -1,0 +1,171 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: transparent;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  color: #fff;
+  overflow: hidden;
+  -webkit-app-region: drag; /* 允许拖拽窗口 */
+}
+
+.overlay-container {
+  width: 100%;
+  height: 100vh;
+  background: rgba(10, 20, 30, 0.85);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 1rem;
+  overflow-y: auto;
+  border-left: 2px solid rgba(233, 69, 96, 0.5);
+}
+
+/* 滚动条样式 */
+.overlay-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.overlay-container::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.overlay-container::-webkit-scrollbar-thumb {
+  background: rgba(233, 69, 96, 0.5);
+  border-radius: 3px;
+}
+
+.overlay-header {
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  -webkit-app-region: drag;
+}
+
+.overlay-header h2 {
+  font-size: 1.25rem;
+  color: #e94560;
+  margin-bottom: 0.25rem;
+}
+
+.overlay-subtitle {
+  font-size: 0.75rem;
+  color: #888;
+}
+
+.section {
+  margin-bottom: 1.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  padding: 1rem;
+  -webkit-app-region: no-drag;
+}
+
+.section h3 {
+  font-size: 1rem;
+  color: #fff;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.cards-display {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 50px;
+  height: 70px;
+  background: #fff;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  -webkit-app-region: no-drag;
+}
+
+.card-rank {
+  font-size: 1.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.card-suit {
+  font-size: 1.5rem;
+}
+
+.stat-item {
+  margin-bottom: 0.75rem;
+}
+
+.stat-label {
+  font-size: 0.875rem;
+  color: #aaa;
+  margin-bottom: 0.25rem;
+}
+
+.stat-value {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.stats-grid {
+  margin-top: 1rem;
+}
+
+.recommendation {
+  text-align: center;
+  padding: 1rem;
+  background: rgba(233, 69, 96, 0.2);
+  border-radius: 8px;
+  border: 2px solid #e94560;
+  -webkit-app-region: no-drag;
+}
+
+.recommendation-action {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #e94560;
+  margin-bottom: 0.5rem;
+}
+
+.recommendation-confidence {
+  font-size: 0.875rem;
+  color: #aaa;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 2rem;
+  color: #888;
+  font-style: italic;
+  -webkit-app-region: drag;
+}
+
+.pot-display {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #f39c12;
+}
+
+.explanation {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 6px;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: #ddd;
+}
+
+.content {
+  -webkit-app-region: no-drag;
+}
+
